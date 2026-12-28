@@ -1,0 +1,48 @@
+{
+  "sample_passages": 120000,
+  "queries_total": 2896,
+  "queries_scored": 810,
+  "policies": {
+    "raw": {
+      "queries": 810,
+      "ndcg@10": 0.4811,
+      "map@100": 0.4292,
+      "recall@100": 0.8587,
+      "vocabulary": 492970,
+      "tokens": 7429542,
+      "tokens_per_passage": 61.91,
+      "index_seconds": 4.5
+    },
+    "folded": {
+      "queries": 810,
+      "ndcg@10": 0.5142,
+      "map@100": 0.4605,
+      "recall@100": 0.8891,
+      "vocabulary": 407264,
+      "tokens": 7429474,
+      "tokens_per_passage": 61.91,
+      "index_seconds": 8.7
+    },
+    "stemmed": {
+      "queries": 810,
+      "ndcg@10": 0.5596,
+      "map@100": 0.4976,
+      "recall@100": 0.9328,
+      "vocabulary": 205818,
+      "tokens": 7429542,
+      "tokens_per_passage": 61.91,
+      "index_seconds": 18.1
+    },
+    "stemmed+": {
+      "queries": 810,
+      "ndcg@10": 0.5525,
+      "map@100": 0.4935,
+      "recall@100": 0.9312,
+      "vocabulary": 205771,
+      "tokens": 6408659,
+      "tokens_per_passage": 53.41,
+      "index_seconds": 17.6
+    }
+  },
+  "seconds": 116.4
+}
